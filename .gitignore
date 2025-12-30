@@ -1,0 +1,7 @@
+# Build artifacts
+intermediate/
+bin/
+
+# Python cache
+__pycache__/
+*.pyc
